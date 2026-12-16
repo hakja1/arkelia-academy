@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>제한 열람 안내 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/dialog.css">
+  <link rel="stylesheet" href="css/archive.css">
+  <script type="module" src="js/archive.js"></script>
+</head>
+<body id="reading">
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header><div class="wrap row">
+    <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+    <a href="index.html">공개 홈페이지로 복귀</a>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section id="notice">
+      <h1 tabindex="-1">제한 열람 안내</h1>
+      <h2>작품 내용 미리보기 주의</h2>
+      <p>다음 영역에는 작품의 진행 및 세계관과 관련된 정보가 포함되어 있습니다. 직접 작품을 플레이하며 발견하는 경험을 원하시는 경우 열람하지 않는 것을 권장합니다.</p>
+      <p>이 안내는 작품 내용의 사전 노출을 줄이기 위한 것입니다. 로그인이나 신원 확인은 필요하지 않습니다.</p>
+      <div class="actions"><a id="back" href="index.html">돌아가기</a><button id="enter" disabled>열람 계속</button></div>
+    </section>
+    <div role="status" id="status"></div>
+    <div id="room" hidden></div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer class="wrap"><button id="up">맨 위로 ↑</button></footer>
+</body>
+</html>

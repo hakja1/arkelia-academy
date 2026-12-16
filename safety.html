@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>안전교육 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/content.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dialog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header>
+    <div class="utility">
+      <div class="wrap row">
+        <time datetime="2032-03-02">2032.03.02</time>
+        <nav aria-label="보조 메뉴" class="row" id="utility"></nav>
+      </div>
+    </div>
+    <div class="wrap row mast">
+      <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+      <nav id="desktop" aria-label="주 메뉴"></nav>
+      <button id="open" aria-controls="drawer" aria-expanded="false" aria-label="전체 메뉴 열기" hidden><span></span></button>
+    </div>
+  </header>
+  <dialog id="drawer" aria-labelledby="menu-title">
+    <div class="row drawer-head"><strong id="menu-title">전체 메뉴</strong><button id="close" aria-label="메뉴 닫기" autofocus>×</button></div>
+    <nav aria-label="모바일 주 메뉴"></nav>
+  </dialog>
+  <div id="notice" class="wrap" role="status"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="frame">
+      <article id="content">
+        <h1 tabindex="-1">안전교육</h1>
+        <section><h2 tabindex="-1" data-anchor id="rules">침식 발생 시 행동요령</h2>
+        <p>모든 학생은 학과와 관계없이 접근 통제를 따라야 합니다. 아래 원칙은 현장 상황에 맞게 적용하세요. 항목의 순서는 행동 순서를 뜻하지 않습니다.</p><figure class="media"><img src="assets/safety/erosion_safety_guide_web.svg" alt="침식 발생 시 행동요령"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns rules"><section><h3>통로 접근 금지</h3><p>통로 가까이 가지 않고 내부로 진입하지 않는다.</p></section>
+        <section><h3>현장 이탈</h3><p>발생 지점에서 벗어나 교수진과 직원의 안내에 따라 대피한다.</p></section>
+        <section><h3>발생 사실 전달</h3><p>안전한 위치에서 교수진이나 직원에게 위치 및 확인한 상황을 알린다.</p></section>
+        <section><h3>현장 통제 준수</h3><p>통제 구역 밖에 머무르고 현장 통제 및 대피 지시에 따른다.</p></section>
+        <section><h3>임의 대응 금지</h3><p>학생은 직접 조사하거나 봉쇄하지 않고 교직원의 대응을 방해하지 않는다.</p></section>
+        <section><h3>공식 공지 확인</h3><p>일정 변경 및 접근 허용 안내를 확인하고 허용 전 통제 구역에 들어가지 않는다.</p></section></div><p>교수진과 직원은 주변 인원의 대피를 돕고 통로를 임시 봉쇄합니다. 상황에 따라 수업과 실습 일정이 달라질 수 있습니다.</p></section><nav class="related" aria-label="관련 안내"><strong>관련 안내</strong><a href="erosion.html">침식 현상</a><a href="education.html#defense">방위학과</a></nav>
+      </article>
+    </div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row foot">
+        <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+        <nav aria-label="하단 메뉴" class="row" id="bottom"></nav>
+        <button id="up" aria-label="맨 위로">↑</button>
+      </div>
+      <p>이 홈페이지는 창작 작품의 세계관을 바탕으로 구성한 가상의 교육기관 안내 사이트입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>

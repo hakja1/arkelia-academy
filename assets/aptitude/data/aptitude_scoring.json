@@ -1,0 +1,50 @@
+{
+  "questionCount": 12,
+  "perQuestion": 4,
+  "primary": 2,
+  "secondary": 1,
+  "axes": [
+    "curiosity",
+    "analysis",
+    "challenge",
+    "judgment",
+    "responsibility",
+    "cooperation"
+  ],
+  "expectedMax": {
+    "curiosity": 17,
+    "analysis": 21,
+    "challenge": 19,
+    "judgment": 16,
+    "responsibility": 21,
+    "cooperation": 10
+  },
+  "rounding": "Math.round",
+  "bands": [
+    {
+      "id": "exploration_primary",
+      "min": 80,
+      "max": 100
+    },
+    {
+      "id": "exploration",
+      "min": 60,
+      "max": 79
+    },
+    {
+      "id": "balanced",
+      "min": 41,
+      "max": 59
+    },
+    {
+      "id": "defense",
+      "min": 21,
+      "max": 40
+    },
+    {
+      "id": "defense_primary",
+      "min": 0,
+      "max": 20
+    }
+  ]
+}

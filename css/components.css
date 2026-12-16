@@ -1,0 +1,34 @@
+#desktop {display:flex; justify-content:space-between; width:min(76%,880px)}
+.group {display:flex; align-items:center}
+.group a,.group button {min-height:52px; font-size:18px; font-weight:700}
+.group button::after,#side button::after {
+  content:""; width:7px; height:7px; border:solid currentColor; border-width:0 2px 2px 0;
+  transform:translateY(-2px) rotate(45deg); transition:transform 160ms
+}
+.group button[aria-expanded=true]::after,#side button[aria-expanded=true]::after {transform:translateY(2px) rotate(225deg)}
+.group:has([aria-expanded=true]),.group.active {color:var(--ark-brand-blue)}
+#mega {
+  position:absolute; top:100%; left:0; width:100%; background:white; border-top:2px solid var(--ark-brand-blue);
+  max-height:calc(100dvh - 140px); overflow:auto; box-shadow:0 16px 24px #081e421a;
+}
+#mega .wrap {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); padding-block:24px 32px}
+#mega section {border-left:1px solid var(--ark-public-shade); padding:0 clamp(10px,1.4vw,24px)}
+#mega section:last-child {border-right:1px solid var(--ark-public-shade)}
+#mega section.active {background:var(--ark-public-panel)}
+#mega strong a {font-size:19px; color:var(--ark-public-heading); margin-bottom:8px}
+.links a,#mega strong a {display:flex; justify-content:start}
+.links .nested {font-size:14px; padding-left:14px; position:relative}
+.nested::before {content:""; width:5px; height:1px; background:var(--ark-public-border); position:absolute; left:1px}
+#drawer {margin:0 0 0 auto; width:min(100%,400px); height:100%; max-height:100%; max-width:100%; border:0; padding:0; color:inherit; overscroll-behavior:contain}
+#drawer::backdrop {background:#081e4277}
+.drawer-head {justify-content:space-between; background:var(--ark-brand-navy); color:white; padding:10px 16px; font-size:20px}
+#close {font:32px/1 var(--ark-font-latin); color:white; text-decoration:none}
+#drawer .group {padding:4px 12px 4px 24px; border-bottom:1px solid var(--ark-public-shade); justify-content:space-between}
+#drawer .links {padding:8px 24px; background:var(--ark-public-panel)}
+#open span {background:currentColor; width:24px; height:2px; box-shadow:0 -7px,0 7px}
+#side button {width:100%; padding:0 16px; justify-content:space-between; color:white; background:var(--ark-brand-navy)}
+#up {border:1px solid var(--ark-public-border); color:var(--ark-brand-navy); font:24px var(--ark-font-latin); border-radius:6px}
+#notice:not(:empty) {padding:16px; margin-top:16px; background:var(--ark-public-panel)}
+#notice button,#notice a {margin-left:12px; text-decoration:underline}
+.group.active > a {text-decoration:underline; text-underline-offset:5px}
+.drawer-head :focus-visible {outline-color:white;outline-offset:-3px}

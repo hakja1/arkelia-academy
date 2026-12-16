@@ -1,0 +1,51 @@
+#exam {max-width:1080px}
+#exam :is(#intro,#step) {max-width:720px; margin-inline:auto}
+#intro p {line-height:1.85}
+#exam :is(#start,.controls,.downloads) {margin-top:24px}
+#exam button:disabled {cursor:not-allowed; color:var(--ark-public-text); background:var(--ark-public-panel); border-color:var(--line); text-decoration:none}
+#exam [role=status]:not(:empty) {padding-block:12px; color:var(--ark-brand-secondary)}
+#exam [role=status] button {text-decoration:underline; margin-inline:12px}
+.counter {font-weight:bold; color:var(--ark-public-border)}
+#exam progress {width:100%; height:10px; display:block; margin:12px 0 30px; accent-color:var(--blue)}
+#exam fieldset {min-width:0; margin:0; border:none; padding:0}
+#exam legend {width:100%; padding:0; line-height:1.55; margin-bottom:22px; font-weight:700; font-size:20px}
+#exam legend small {display:block; font-size:14px; margin-bottom:6px; color:var(--ark-public-border)}
+#choices {display:grid; gap:12px; clear:both}
+#choices label {display:flex; align-items:center; gap:14px; cursor:pointer; padding:16px 18px; border-radius:6px; border:1px solid var(--ark-public-border); background:white; min-height:56px; transition:background 160ms}
+#choices input {width:20px; height:20px; flex:none; margin:0; accent-color:var(--blue)}
+#choices label:hover {border-color:var(--blue)}
+#choices label:focus-within {outline:3px solid var(--ark-public-border); outline-offset:2px}
+#choices label:has(:checked) {font-weight:bold; border-color:var(--blue); box-shadow:inset 0 0 0 1px var(--blue); background:var(--panel)}
+#choices label:has(:checked)::after {content:'✓'; margin-left:auto; color:var(--blue)}
+#hint {min-height:26px; margin:8px 0; font-size:14px}
+#exam .controls,#exam .downloads {display:flex; flex-wrap:wrap; gap:12px; justify-content:center}
+#exam .controls button {flex:1}
+#reset {display:block; margin:18px auto 0; text-decoration:underline; color:var(--ark-public-border)}
+#summary {margin-bottom:48px}
+#summary h2 {color:var(--ark-public-heading); font-size:26px}
+#summary h3 {margin-top:32px}
+.ratios,.indices {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); margin:20px 0}
+.ratios div {border-top:3px solid var(--ark-aptitude-exploration); background:var(--panel); padding:20px}
+.ratios div+div {border-color:var(--ark-aptitude-defense)}
+#summary dd {margin:0; font-weight:bold}
+.ratios dd {font-size:32px; color:var(--ark-public-heading)}
+.indices {grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 24px}
+.indices div {display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--line)}
+.indices dd {color:var(--ark-public-border)}
+#summary .lead {margin-top:24px}
+#result figure {text-align:center}
+#sheet {width:100%; max-width:680px; margin:0 auto 16px}
+#sheet[aria-busy=true] {visibility:hidden; height:0; overflow:hidden}
+#sheet svg {display:block; width:100%; height:auto}
+#confirm-clear {color:var(--ark-public-text); padding:28px; border:0; border-radius:6px; width:min(92%,400px)}
+#confirm-clear::backdrop {background:#081e42bb}
+@media(max-width:767px){
+  #exam legend {font-size:18px}
+  #choices label {padding:14px 12px; gap:10px}
+  #exam .downloads {flex-direction:column}
+  .ratios div {padding:14px}
+  .ratios dd {font-size:26px}
+  .indices {grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px}
+  #summary h2 {font-size:22px}
+  #exam .action {padding-inline:12px}
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>침식 현상 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/content.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dialog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header>
+    <div class="utility">
+      <div class="wrap row">
+        <time datetime="2032-03-02">2032.03.02</time>
+        <nav aria-label="보조 메뉴" class="row" id="utility"></nav>
+      </div>
+    </div>
+    <div class="wrap row mast">
+      <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+      <nav id="desktop" aria-label="주 메뉴"></nav>
+      <button id="open" aria-controls="drawer" aria-expanded="false" aria-label="전체 메뉴 열기" hidden><span></span></button>
+    </div>
+  </header>
+  <dialog id="drawer" aria-labelledby="menu-title">
+    <div class="row drawer-head"><strong id="menu-title">전체 메뉴</strong><button id="close" aria-label="메뉴 닫기" autofocus>×</button></div>
+    <nav aria-label="모바일 주 메뉴"></nav>
+  </dialog>
+  <div id="notice" class="wrap" role="status"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="frame">
+      <article id="content">
+        <h1 tabindex="-1">침식 현상</h1>
+        <section><h2 tabindex="-1" data-anchor id="overview">지표에서 관측한 변화</h2>
+        <p>침식이 발생하면 지표에 싱크홀 형태의 통로가 나타납니다. 발생 위치와 시점, 지속 시간은 불규칙합니다. 최근에는 발생 빈도가 높아지고 통로의 규모도 커지고 있습니다. 통로의 깊이와 내부 형상은 확인되지 않았으며 통과는 위험합니다.</p><figure class="media"><img src="assets/safety/erosion_overview_web.svg" alt="침식 현상 개요"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure></section><section><h2 tabindex="-1" data-anchor id="response">현장 대응과 한계</h2>
+        <div class="columns response"><p>교수진과 직원이 현장 접근을 통제하고 주변 주민의 대피를 돕습니다. 통로가 자연적으로 닫힐 때까지 임시로 봉쇄하고 피해를 조사합니다. 경과에 따라 수업과 실습 일정을 조정합니다.</p>
+        <p>임시 봉쇄는 주변의 접근을 제한하는 조치입니다. 통로의 발생과 유지를 외부에서 제어할 수 없으며 침식을 근본적으로 막는 방법도 아직 확인되지 않았습니다.</p></div></section><nav class="related" aria-label="관련 안내"><strong>관련 안내</strong><a href="safety.html">안전교육</a><a href="education.html#defense">방위학과</a></nav>
+      </article>
+    </div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row foot">
+        <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+        <nav aria-label="하단 메뉴" class="row" id="bottom"></nav>
+        <button id="up" aria-label="맨 위로">↑</button>
+      </div>
+      <p>이 홈페이지는 창작 작품의 세계관을 바탕으로 구성한 가상의 교육기관 안내 사이트입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>

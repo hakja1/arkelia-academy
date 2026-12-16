@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>교육 안내 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/content.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dialog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header>
+    <div class="utility">
+      <div class="wrap row">
+        <time datetime="2032-03-02">2032.03.02</time>
+        <nav aria-label="보조 메뉴" class="row" id="utility"></nav>
+      </div>
+    </div>
+    <div class="wrap row mast">
+      <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+      <nav id="desktop" aria-label="주 메뉴"></nav>
+      <button id="open" aria-controls="drawer" aria-expanded="false" aria-label="전체 메뉴 열기" hidden><span></span></button>
+    </div>
+  </header>
+  <dialog id="drawer" aria-labelledby="menu-title">
+    <div class="row drawer-head"><strong id="menu-title">전체 메뉴</strong><button id="close" aria-label="메뉴 닫기" autofocus>×</button></div>
+    <nav aria-label="모바일 주 메뉴"></nav>
+  </dialog>
+  <div id="notice" class="wrap" role="status"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="frame">
+      <article id="content">
+        <h1 tabindex="-1">교육 안내</h1>
+        <section><h2 tabindex="-1" data-anchor id="curriculum">교육과정</h2>
+        <p>학생들은 1년 동안 전공 교육과 현장 실습에 참여합니다. 정규 실습 외에도 자율 탐사와 연구, 교내 활동과 학원가에서의 교류를 통해 관심 분야를 넓힐 수 있습니다.</p></section><div class="columns majors"><section><img width="72" height="72" alt="" src="assets/departments/ark_exploration_emblem.svg"><h2 data-anchor tabindex="-1" id="exploration">개척학과</h2><p>미지의 지역과 현상을 관찰하고, 조사와 분석을 통해 새로운 지식을 발견하는 학과입니다.</p>
+        <p>지형과 자연현상을 관측하고 기록을 분석합니다. 관측 결과를 토대로 가설을 세우고 검증합니다. 탐사 실습은 실제 미개척지에서 진행합니다. 지금까지의 탐사와 실습은 도시 인접부와 미개척지 초입에 한정되어 있습니다.</p><p class="by">담당 교수 <a href="staff.html#vivian">비비안 애쉬포드</a> · 재학생 <a href="students.html#lumia">루미아 벨</a>, <a href="students.html#elin">엘린 포스터</a></p></section>
+        <section><img width="72" height="72" alt="" src="assets/departments/ark_defense_emblem.svg"><h2 data-anchor tabindex="-1" id="defense">방위학과</h2><p>개척 활동과 구성원의 안전을 확보하고, 다양한 위협에 대응하여 우리가 살아가는 세계를 지키는 학과입니다.</p>
+        <p>전투와 실기 훈련을 통해 주변 상황을 파악하고 변화에 대응하는 법을 배웁니다. 침식 현상과 현장 통제 원칙도 익힙니다. 실제 침식 현장에서는 방위학과 학생도 접근 통제를 따라야 합니다.</p><p class="by">담당 교수 <a href="staff.html#leona">레오나 발렌트</a> · 재학생 <a href="students.html#cecilia">세실리아 크레인</a>, <a href="students.html#rita">리타 에버렛</a></p></section></div><section><h2 tabindex="-1" data-anchor id="joint">합동실습</h2>
+        <figure class="media"><img src="assets/education/joint_training_web.svg" alt="합동실습 운영 개념도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><p>개척학과는 지형과 현상을 조사하고 발견한 내용을 기록합니다. 방위학과는 주변의 위험 요소를 살피고 참여 인원의 안전을 확보합니다. 두 학과는 관측 결과와 현장 경험을 공유합니다. 도해의 연결선은 협력 관계를 나타냅니다.</p></section><nav class="related" aria-label="관련 안내"><strong>관련 안내</strong><a href="world.html">현실 세계 및 미개척지</a><a href="erosion.html">침식 현상</a><a href="safety.html">안전교육</a><a href="admission.html">입학 안내</a><a href="aptitude.html">학과 적성검사</a></nav>
+      </article>
+    </div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row foot">
+        <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+        <nav aria-label="하단 메뉴" class="row" id="bottom"></nav>
+        <button id="up" aria-label="맨 위로">↑</button>
+      </div>
+      <p>이 홈페이지는 창작 작품의 세계관을 바탕으로 구성한 가상의 교육기관 안내 사이트입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>

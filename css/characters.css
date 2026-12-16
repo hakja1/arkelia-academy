@@ -1,0 +1,16 @@
+.roster {display:grid; gap:var(--gap); margin-top:32px; grid-template-columns:repeat(2,minmax(0,1fr))}
+.roster.staff {grid-template-columns:repeat(3,minmax(0,1fr))}
+.roster a {display:block; border-radius:6px; overflow:hidden; border:1px solid var(--line); background:white; text-decoration:none}
+.roster a:hover,.roster [data-last] {border-color:var(--blue)}
+.roster strong,.roster span {display:block; padding-inline:18px}
+.roster strong {font-size:20px; margin-top:14px; color:var(--ark-public-heading)}
+.roster span {padding-bottom:18px}
+.roster img {width:100%}
+.profile-grid {display:grid; grid-template-columns:45% 1fr; gap:var(--gap); align-items:start}
+.profile-grid .media {margin:0}
+#profile h3 {margin-top:40px; padding-bottom:14px; border-bottom:2px solid var(--ark-public-border)}
+#profile .facts {border:0}
+#profile .related {margin:24px 0}
+@media(max-width:767px){
+  .roster,.roster.staff,.profile-grid {grid-template-columns:minmax(0,1fr)}
+}

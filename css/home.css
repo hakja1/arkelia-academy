@@ -1,0 +1,110 @@
+@import url("dialog.css");
+main {--gap:24px; --space:80px; --blue:var(--ark-brand-blue); --navy:var(--ark-brand-navy); --line:var(--ark-public-shade)}
+main p {margin:12px 0 0; text-wrap:pretty}
+main a {text-decoration:none}
+.vision {display:grid; align-items:center; background:var(--ark-public-panel)}
+.vision img,.intro {grid-area:1/1}
+.vision img {width:100%}
+.intro {z-index:1; width:40%; padding-left:3.5%; margin-block:48px}
+.intro [lang] {font:700 14px var(--ark-font-latin); letter-spacing:.22em; color:var(--ark-public-border)}
+.intro [lang]::before {content:""; display:inline-block; width:34px; height:2px; margin-right:12px; background:currentColor; vertical-align:middle}
+.vision #top {font-size:clamp(40px,3vw,44px); letter-spacing:-.062em; margin:18px 0 22px; line-height:1.32; text-wrap:balance}
+#top span {color:var(--blue); display:block}
+.intro p {line-height:1.85; letter-spacing:-.025em}
+.actions {display:flex; gap:12px; margin-top:32px}
+.action {display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:8px 22px; border:1px solid var(--navy); border-radius:4px; font-weight:700; background:var(--navy); color:white; gap:20px}
+.action.outline {background:white; color:var(--ark-public-heading); border-color:var(--ark-public-border)}
+.action:hover {color:white; background:var(--blue); border-color:var(--blue)}
+.actions a::after,.test a::after,.quick>a::after,.people button::after {content:""; width:7px; height:7px; border:solid currentColor; border-width:2px 2px 0 0; transform:rotate(45deg)}
+.quick {display:grid; grid-template-columns:repeat(6,1fr); background:var(--navy); color:white}
+.quick>a,.people button {position:relative; width:100%; min-height:78px; gap:20px; font-size:17px; font-weight:700}
+.quick>a:not(:first-child)::before,.people button::before {content:""; position:absolute; left:0; height:30%; width:1px; background:var(--ark-public-shade); opacity:.32}
+.quick>a::after,.people button::after {color:var(--ark-brand-highlight)}
+.quick>a:hover,.people button:hover,.people button[aria-expanded=true] {background:var(--ark-brand-secondary); color:white}
+.quick :focus-visible,.test :focus-visible {outline:3px solid var(--ark-brand-highlight); outline-offset:-5px}
+.people {position:relative}
+.people button::after {transform:rotate(135deg) translate(-1px,1px)}
+.people button[aria-expanded=true]::after {transform:rotate(-45deg)}
+#members {position:absolute; bottom:100%; left:0; right:0; background:white; color:var(--navy); border:1px solid var(--navy); z-index:2}
+#members a {display:flex; min-height:50px; font-weight:700}
+#members a+a {border-top:1px solid var(--line)}
+#members a:hover {background:var(--ark-public-panel)}
+.block {padding-block:var(--space)}
+.block h2,.test h2 {letter-spacing:-.035em}
+.pair,.subjects {display:grid; gap:var(--gap); grid-template-columns:repeat(2,minmax(0,1fr))}
+.block>div.pair,.subjects {margin-top:28px}
+.departments .pair>a {display:flex; align-items:center; gap:24px; padding:32px; background:white; border:1px solid var(--line); border-top:3px solid var(--ark-education-frame); border-radius:4px}
+.departments img {width:86px; flex:none}
+h3,.creed h2 a {display:flex; align-items:center; justify-content:space-between; gap:8px}
+h3::after,.creed h2 a::after {content:"→"; font:24px/1 var(--ark-font-latin); color:var(--blue)}
+.block a:is(:hover,:focus-visible) h3,.creed a:hover {color:var(--blue); text-decoration:underline; text-underline-offset:5px}
+.research {background:var(--ark-public-panel)}
+.subjects {grid-template-columns:repeat(3,minmax(0,1fr)); gap:0}
+.subjects a {padding-inline:32px}
+.subjects a:first-child {padding-left:0}
+.subjects a:last-child {padding-right:0}
+.subjects a+a {border-left:1px solid var(--ark-brand-emblem)}
+.life .pair a {border-block:1px solid var(--line); padding:24px 0}
+.test {display:flex; justify-content:space-between; align-items:center; gap:32px; padding:44px 48px; background:var(--navy); color:white}
+.test h2 {color:white}
+.test p {max-width:690px; color:var(--ark-public-panel)}
+.test .action {flex:none}
+.creed {align-items:center}
+.creed h2 a {width:fit-content; gap:24px; min-height:44px; padding-bottom:12px}
+.creed p {border-bottom:1px solid var(--line); padding:18px 0; margin:0; font-size:18px}
+.creed figure {margin:0; display:grid; justify-items:center; gap:16px}
+.creed img {width:min(100%,320px)}
+@media (min-width:1024px) {
+  .vision #top {font-size:40px; letter-spacing:-.06em}
+  .intro {padding-left:2.75%}
+}
+@media (min-width:1024px) and (max-width:1263px) {
+  .vision #top span {display:inline}
+}
+@media (max-width:1199px) {
+  .departments .pair>a {padding:24px; gap:16px}
+  .departments img {width:72px}
+  .intro {margin-block:32px}
+  .action {padding-inline:16px; gap:14px}
+}
+@media (max-width:1023px) {
+  .vision {background:transparent}
+  .vision img,.intro {grid-area:auto}
+  .intro {width:100%; padding:0; margin:40px auto 32px}
+  .intro p {max-width:620px}
+  .quick {grid-template-columns:repeat(3,1fr)}
+  .quick>a,.people button {min-height:60px}
+  .quick>:nth-child(n+4) {border-top:1px solid var(--ark-brand-secondary)}
+  .quick>a:nth-child(4)::before {display:none}
+  .subjects {grid-template-columns:1fr}
+  .subjects a {padding:20px 0}
+  .subjects a+a {border-left:0; border-top:1px solid var(--line)}
+  .subjects a:last-child {padding-bottom:0}
+  .subjects a:first-child {padding-top:0}
+  .departments .pair>a {flex-direction:column; align-items:start}
+  .departments .pair a div {width:100%}
+  .test {padding:32px}
+  .creed p {font-size:16px}
+}
+@media (max-width:767px) {
+  main {--gap:16px; --space:40px}
+  .vision #top {font-size:clamp(28px,8vw,32px); margin:14px 0 16px}
+  .intro [lang] {font-size:13px}
+  .intro p {line-height:1.7}
+  .actions {margin-top:24px}
+  .actions a {flex:1; padding-inline:6px; gap:10px}
+  .quick>a,.people button {font-size:14px; gap:8px; min-height:56px}
+  .quick>a::after,.people button::after {width:6px; height:6px}
+  .pair {grid-template-columns:1fr}
+  .block>div.pair,.subjects {margin-top:20px}
+  .life .pair {gap:0}
+  .life .pair a+a {border-top:0}
+  .test {padding:28px 20px; display:block}
+  .test a {margin-top:20px}
+  .creed figure {margin-top:12px}
+}
+@media (max-width:355px) {
+  .vision #top {letter-spacing:-.07em}
+  #top span {display:inline}
+  .quick>a,.people button {gap:5px}
+}

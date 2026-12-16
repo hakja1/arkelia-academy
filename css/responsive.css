@@ -1,0 +1,32 @@
+@media (min-width:1024px) {
+  #open,#side button {display:none}
+}
+@media (max-width:1023px) {
+  #desktop,#side strong {display:none}
+  .mast {min-height:76px}
+  #frame:has(#side) {grid-template-columns:minmax(0,1fr)}
+  #frame {padding-top:24px}
+  .foot {gap:16px}
+  #bottom a+a::before {margin-inline:10px}
+}
+@media (max-width:767px) {
+  .wrap {width:calc(100% - 32px)}
+  .mast {min-height:68px}
+  .brand {width:148px}
+  .utility,.utility time {font-size:13px; letter-spacing:0}
+  #utility a+a::before {margin-inline:8px}
+  .utility .row,.foot {flex-wrap:wrap}
+  #frame {padding-block:16px 40px}
+  #frame:has(#side) {gap:16px}
+  .banner {padding:22px 0}
+  .banner strong,h1 {font-size:26px}
+  h2 {font-size:22px}
+  h3 {font-size:18px}
+  .foot {padding:20px 0 12px; justify-content:space-between}
+  #bottom {order:1; width:100%; flex-wrap:wrap; justify-content:space-between; font-size:13px}
+  #bottom a+a::before {display:none}
+  footer p {font-size:13px}
+}
+@media (max-height:510px) and (min-width:1024px) {
+  #mega {position:fixed; top:0; max-height:100dvh}
+}

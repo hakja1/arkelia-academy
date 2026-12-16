@@ -1,0 +1,288 @@
+{
+  "groups": [
+    {
+      "label": "학원 소개",
+      "english": "ABOUT",
+      "items": [
+        {
+          "name": "교장 인사말",
+          "href": "about.html#greeting"
+        },
+        {
+          "name": "학원 개요",
+          "href": "about.html#overview"
+        },
+        {
+          "name": "교육이념 및 신조",
+          "href": "about.html#creed"
+        },
+        {
+          "name": "학원 상징",
+          "href": "about.html#symbols"
+        },
+        {
+          "name": "교직원 소개",
+          "href": "staff.html"
+        }
+      ]
+    },
+    {
+      "label": "교육 안내",
+      "english": "EDUCATION",
+      "items": [
+        {
+          "name": "교육과정",
+          "href": "education.html#curriculum"
+        },
+        {
+          "name": "개척학과",
+          "href": "education.html#exploration"
+        },
+        {
+          "name": "방위학과",
+          "href": "education.html#defense"
+        },
+        {
+          "name": "합동실습",
+          "href": "education.html#joint"
+        }
+      ]
+    },
+    {
+      "label": "연구·개척",
+      "english": "RESEARCH & EXPLORATION",
+      "items": [
+        {
+          "name": "현실 세계",
+          "href": "world.html#reality"
+        },
+        {
+          "name": "미개척지 관측자료",
+          "href": "world.html#regions"
+        },
+        {
+          "name": "노바 산맥",
+          "href": "world.html#nova-mountains",
+          "parent": "regions"
+        },
+        {
+          "name": "비아 협곡",
+          "href": "world.html#via-canyon",
+          "parent": "regions"
+        },
+        {
+          "name": "루멘 평원",
+          "href": "world.html#lumen-plains",
+          "parent": "regions"
+        },
+        {
+          "name": "실바 삼림",
+          "href": "world.html#silva-forest",
+          "parent": "regions"
+        },
+        {
+          "name": "솔라 해안",
+          "href": "world.html#sola-coast",
+          "parent": "regions"
+        },
+        {
+          "name": "구조체 기술",
+          "href": "technology.html"
+        },
+        {
+          "name": "침식 현상",
+          "href": "erosion.html"
+        }
+      ]
+    },
+    {
+      "label": "학원 생활",
+      "english": "CAMPUS LIFE",
+      "items": [
+        {
+          "name": "학원도시 안내",
+          "href": "campus.html#city"
+        },
+        {
+          "name": "학원 시설 안내",
+          "href": "campus.html#facilities"
+        },
+        {
+          "name": "재학생 소개",
+          "href": "students.html"
+        },
+        {
+          "name": "안전교육",
+          "href": "safety.html"
+        }
+      ]
+    },
+    {
+      "label": "입학 안내",
+      "english": "ADMISSIONS",
+      "items": [
+        {
+          "name": "신입생 안내",
+          "href": "admission.html#freshmen"
+        },
+        {
+          "name": "학과 선택 안내",
+          "href": "admission.html#choice"
+        },
+        {
+          "name": "학과 적성검사",
+          "href": "aptitude.html"
+        }
+      ]
+    }
+  ],
+  "aux": [
+    {
+      "name": "사이트맵",
+      "href": "sitemap.html"
+    },
+    {
+      "name": "내부 기록 열람",
+      "href": "restricted-gate.html"
+    }
+  ],
+  "docs": {
+    "index.html": {
+      "title": "메인",
+      "group": "공통",
+      "keys": [
+        "top"
+      ]
+    },
+    "about.html": {
+      "title": "학원 소개",
+      "group": "학원 소개",
+      "keys": [
+        "greeting",
+        "overview",
+        "creed",
+        "symbols"
+      ]
+    },
+    "staff.html": {
+      "title": "교직원 소개",
+      "group": "학원 소개",
+      "keys": [
+        "list",
+        "astellia",
+        "leona",
+        "vivian"
+      ]
+    },
+    "education.html": {
+      "title": "교육 안내",
+      "group": "교육 안내",
+      "keys": [
+        "curriculum",
+        "exploration",
+        "defense",
+        "joint"
+      ]
+    },
+    "world.html": {
+      "title": "현실 세계 및 미개척지",
+      "group": "연구·개척",
+      "keys": [
+        "reality",
+        "regions",
+        "academy-city",
+        "nova-mountains",
+        "via-canyon",
+        "lumen-plains",
+        "silva-forest",
+        "sola-coast"
+      ]
+    },
+    "technology.html": {
+      "title": "구조체 기술",
+      "group": "연구·개척",
+      "keys": [
+        "intro",
+        "upload",
+        "status"
+      ]
+    },
+    "erosion.html": {
+      "title": "침식 현상",
+      "group": "연구·개척",
+      "keys": [
+        "overview",
+        "response"
+      ]
+    },
+    "campus.html": {
+      "title": "학원 생활",
+      "group": "학원 생활",
+      "keys": [
+        "city",
+        "facilities",
+        "city-academy-district",
+        "city-residential",
+        "city-commercial",
+        "city-research",
+        "city-administration",
+        "city-amenities",
+        "city-academy-zone",
+        "campus-main-building",
+        "campus-training-room",
+        "campus-exploration-building",
+        "campus-defense-building",
+        "campus-dormitory",
+        "campus-amenities"
+      ]
+    },
+    "students.html": {
+      "title": "재학생 소개",
+      "group": "학원 생활",
+      "keys": [
+        "list",
+        "lumia",
+        "cecilia",
+        "rita",
+        "elin"
+      ]
+    },
+    "safety.html": {
+      "title": "안전교육",
+      "group": "학원 생활",
+      "keys": [
+        "rules"
+      ]
+    },
+    "admission.html": {
+      "title": "입학 안내",
+      "group": "입학 안내",
+      "keys": [
+        "freshmen",
+        "choice",
+        "test"
+      ]
+    },
+    "aptitude.html": {
+      "title": "학과 적성검사",
+      "group": "입학 안내",
+      "keys": [
+        "intro"
+      ]
+    },
+    "sitemap.html": {
+      "title": "사이트맵",
+      "group": "보조",
+      "keys": [
+        "menus"
+      ]
+    },
+    "restricted-gate.html": {
+      "title": "제한 열람 안내",
+      "group": "보조",
+      "keys": [
+        "notice"
+      ]
+    }
+  }
+}

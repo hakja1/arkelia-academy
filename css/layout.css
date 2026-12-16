@@ -1,0 +1,26 @@
+header {position:relative; z-index:3; background:white; border-bottom:1px solid var(--ark-public-shade)}
+.utility {background:var(--ark-brand-navy); color:white; font-size:14px}
+.utility time {font:700 14px var(--ark-font-latin); letter-spacing:1px; margin-right:auto}
+.utility a:hover,.utility [aria-current] {color:white}
+.utility :focus-visible {outline-color:white; outline-offset:-4px}
+#utility a+a::before,#bottom a+a::before {content:""; width:1px; height:12px; background:currentColor; opacity:.32; margin:0 18px}
+.mast {min-height:94px; justify-content:space-between}
+.brand {width:180px; flex:none}
+main {flex:1}
+#content {min-width:0}
+#frame {padding-block:64px 80px}
+#top {font-size:clamp(28px,3vw,44px)}
+.banner {background:var(--ark-public-panel); padding:36px 0; border-bottom:4px double var(--ark-public-shade)}
+.banner strong {font-size:32px; color:var(--ark-brand-navy)}
+.banner span {display:block; font:700 14px var(--ark-font-latin); color:var(--ark-public-border); letter-spacing:2px}
+#crumb {display:flex; flex-wrap:wrap; gap:0 12px; align-items:center; font-size:14px; border-bottom:1px solid var(--ark-public-shade); padding:8px 0}
+#crumb a {justify-content:start}
+#frame:has(#side) {display:grid; grid-template-columns:232px minmax(0,1fr); gap:24px; align-items:start}
+#side strong {display:block; background:var(--ark-brand-navy); color:white; padding:18px; font-size:20px}
+#side a {padding-inline:16px; border-bottom:1px solid var(--ark-public-shade)}
+#side a[aria-current] {background:var(--ark-public-panel); font-weight:bold}
+footer {border-top:4px double var(--ark-public-shade); background:white; font-size:14px}
+.foot {gap:24px; padding-block:28px}
+.foot .brand {width:150px}
+#bottom {margin-left:auto; font-weight:700}
+footer p {margin:0; padding:18px 0 26px; border-top:1px solid var(--ark-public-shade)}

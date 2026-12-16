@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>요청하신 항목을 찾을 수 없습니다 | 아르켈리아 학원</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;border-top:8px solid #081e42;background:#fbfdff;color:#102a4b;font:16px/1.65 "Noto Sans CJK KR","Malgun Gothic",NanumGothic,sans-serif;word-break:keep-all}
+    main {width:min(640px,100% - 32px);margin:clamp(40px,10vw,120px) auto}
+    img {display:block;width:180px;margin-bottom:48px}
+    strong {display:block;color:#1767a7;border-top:2px solid #163e70;padding-top:24px;letter-spacing:.15em}
+    h1 {font-size:clamp(26px,4vw,32px);line-height:1.35;color:#0a2850;margin:12px 0}
+    nav {display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    a {flex:1 0 144px;padding:12px;text-align:center;border:1px solid #163e70;border-radius:4px;color:#163e70;font-weight:bold}
+    a:first-child {color:white;background:#163e70}
+    a:focus-visible {outline:3px solid #0966c8;outline-offset:3px}
+  </style>
+</head>
+<body>
+  <main>
+    <img alt="아르켈리아 학원" width="180" height="48">
+    <strong>404</strong>
+    <h1>요청하신 항목을 찾을 수 없습니다.</h1>
+    <p>사이트맵에서 다시 선택해 주세요.</p>
+    <nav aria-label="페이지 이동"><a href="index.html">메인으로</a><a href="sitemap.html">사이트맵</a></nav>
+  </main>
+  <script>
+    const project = location.pathname.split('/')[1]
+    const base = new URL(project ? '/' + project + '/' : '/', location.origin)
+    for (const a of document.links) a.href = new URL(a.getAttribute('href'),base)
+    document.querySelector('img').src = new URL('assets/brand/logos/academy_logo_horizontal_web.svg',base)
+  </script>
+</body>
+</html>

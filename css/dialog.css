@@ -1,0 +1,10 @@
+#poster {padding:0; border:0; color:var(--ark-brand-navy); width:min(94vw,980px); max-height:96dvh}
+#poster::backdrop {background:#081e42bb}
+.tools {display:flex; align-items:center; gap:4px; flex-wrap:wrap; padding:4px 8px}
+.tools strong {margin-right:auto}
+.tools button[aria-label] {font-size:24px}
+.paper {height:74dvh; overflow:auto; background:var(--ark-public-panel); overscroll-behavior:contain}
+.paper img {margin:auto; max-width:none; width:min(100%,52.3dvh); touch-action:none; user-select:none; cursor:grab}
+.paper {touch-action:none}
+.tools button:disabled {opacity:.5;cursor:default}
+@media(max-width:767px){.tools {font-size:14px}}

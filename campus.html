@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>학원 생활 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/content.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dialog.js"></script>
+  <script type="module" src="js/maps.js"></script>
+  <link rel="stylesheet" href="css/maps.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header>
+    <div class="utility">
+      <div class="wrap row">
+        <time datetime="2032-03-02">2032.03.02</time>
+        <nav aria-label="보조 메뉴" class="row" id="utility"></nav>
+      </div>
+    </div>
+    <div class="wrap row mast">
+      <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+      <nav id="desktop" aria-label="주 메뉴"></nav>
+      <button id="open" aria-controls="drawer" aria-expanded="false" aria-label="전체 메뉴 열기" hidden><span></span></button>
+    </div>
+  </header>
+  <dialog id="drawer" aria-labelledby="menu-title">
+    <div class="row drawer-head"><strong id="menu-title">전체 메뉴</strong><button id="close" aria-label="메뉴 닫기" autofocus>×</button></div>
+    <nav aria-label="모바일 주 메뉴"></nav>
+  </dialog>
+  <div id="notice" class="wrap" role="status"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="frame">
+      <article id="content">
+        <h1 tabindex="-1">학원 생활</h1>
+        <div data-dynamic><div role="status" class="announce"></div><div role="tablist" aria-label="학원 생활"><button role="tab" id="tab-city" aria-controls="city">학원도시 안내</button><button role="tab" id="tab-facilities" aria-controls="facilities">학원 시설 안내</button></div><section class="atlas" id="city" data-default="city-academy-zone" role="tabpanel" aria-labelledby="tab-city" hidden>
+        <h2 tabindex="-1">학원도시 안내</h2><p>인간과 구조체가 함께 생활하는 도시입니다. 학원 운영과 도시 행정은 분리되어 있으며 학원 고위직은 주요 도시 정책 결정에 참여합니다. 정책에는 개척과 방위, 연구와 시민 생활의 필요가 함께 반영됩니다.</p>
+        <div class="atlas-grid">
+        <figure class="media">
+        <object type="image/svg+xml" title="학원도시 안내" data-src="assets/campus/academy_city_guide_web.svg" width="1600" height="1000"></object>
+        <button class="action outline" data-zoom aria-haspopup="dialog">자료 확대</button>
+        </figure>
+        <div class="choices"><button data-key="city-academy-district" aria-pressed="false">주변 학원가</button>
+        <button data-key="city-residential" aria-pressed="false">거주시설</button>
+        <button data-key="city-commercial" aria-pressed="false">상업시설</button>
+        <button data-key="city-research" aria-pressed="false">연구기관</button>
+        <button data-key="city-administration" aria-pressed="false">행정기관</button>
+        <button data-key="city-amenities" aria-pressed="false">편의시설</button>
+        <button data-key="city-academy-zone" aria-pressed="false">학원구역</button></div>
+        <div class="summary">
+        <div data-summary="city-academy-district" hidden><h3>주변 학원가</h3><p>주거·상업 시설과 연구·행정기관, 편의시설이 함께 자리한 생활권입니다.</p></div>
+        <div data-summary="city-residential" hidden><h3>거주시설</h3><p>인간과 구조체가 일상을 보내는 주거 공간입니다.</p></div>
+        <div data-summary="city-commercial" hidden><h3>상업시설</h3><p>학원가에서 물건을 사고 일상에 필요한 서비스를 이용하는 곳입니다.</p></div>
+        <div data-summary="city-research" hidden><h3>연구기관</h3><p>다양한 분야의 연구와 기술 관련 활동이 이루어집니다.</p></div>
+        <div data-summary="city-administration" hidden><h3>행정기관</h3><p>학원도시의 행정 업무를 담당합니다.</p></div>
+        <div data-summary="city-amenities" hidden><h3>편의시설</h3><p>학원가 주민의 일상생활을 지원합니다.</p></div>
+        <div data-summary="city-academy-zone" hidden><h3>학원구역</h3><p>도시 중앙에 자리한 학원의 교육 공간입니다.</p></div>
+        </div></div></section><section class="atlas" id="facilities" data-default="campus-main-building" role="tabpanel" aria-labelledby="tab-facilities" hidden>
+        <h2 tabindex="-1">학원 시설 안내</h2><p>공통 교육시설과 학과 교육시설, 생활 지원시설을 용도별로 살펴보세요. 두 안내도는 기능을 중심으로 구성했습니다. 실제 위치나 거리, 이동 경로는 표시하지 않습니다.</p>
+        <div class="atlas-grid">
+        <figure class="media">
+        <object type="image/svg+xml" title="학원 시설 안내" data-src="assets/campus/academy_campus_guide_web.svg" width="1600" height="1000"></object>
+        <button class="action outline" data-zoom aria-haspopup="dialog">자료 확대</button>
+        </figure>
+        <div class="choices"><button data-key="campus-main-building" aria-pressed="false">본관</button>
+        <button data-key="campus-training-room" aria-pressed="false">실습실</button>
+        <button data-key="campus-exploration-building" aria-pressed="false">개척과본관</button>
+        <button data-key="campus-defense-building" aria-pressed="false">방위과본관</button>
+        <button data-key="campus-dormitory" aria-pressed="false">기숙사</button>
+        <button data-key="campus-amenities" aria-pressed="false">편의시설</button></div>
+        <div class="summary">
+        <div data-summary="campus-main-building" hidden><h3>본관</h3><p>학원 구성원이 함께 이용하는 교육시설입니다.</p></div>
+        <div data-summary="campus-training-room" hidden><h3>실습실</h3><p>수업에서 배운 내용을 직접 실습하는 공간입니다.</p></div>
+        <div data-summary="campus-exploration-building" hidden><h3>개척과본관</h3><p>탐사와 조사를 배우고 개척학과 활동에 참여하는 곳입니다.</p></div>
+        <div data-summary="campus-defense-building" hidden><h3>방위과본관</h3><p>상황 판단과 대응을 배우고 방위학과 활동에 참여하는 곳입니다.</p></div>
+        <div data-summary="campus-dormitory" hidden><h3>기숙사</h3><p>학생들이 머물며 함께 생활하는 공간입니다.</p></div>
+        <div data-summary="campus-amenities" hidden><h3>편의시설</h3><p>학생과 교직원의 일상생활을 지원합니다.</p></div>
+        </div></div></section></div><nav class="related" aria-label="관련 안내"><strong>관련 안내</strong><a href="education.html#joint">합동실습</a><a href="students.html">재학생 소개</a><a href="safety.html">안전교육</a></nav>
+      </article>
+    </div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row foot">
+        <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+        <nav aria-label="하단 메뉴" class="row" id="bottom"></nav>
+        <button id="up" aria-label="맨 위로">↑</button>
+      </div>
+      <p>이 홈페이지는 창작 작품의 세계관을 바탕으로 구성한 가상의 교육기관 안내 사이트입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>

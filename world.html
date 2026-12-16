@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>현실 세계 및 미개척지 | 아르켈리아 학원</title>
+  <link rel="icon" href="assets/brand/favicon/favicon.ico">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_16.png" sizes="16x16">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_32.png" sizes="32x32">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon_48.png" sizes="48x48">
+  <link rel="icon" href="assets/brand/favicon/academy_favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/brand/favicon/academy_favicon_180.png" sizes="180x180">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/content.css">
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/dialog.js"></script>
+  <script type="module" src="js/maps.js"></script>
+  <link rel="stylesheet" href="css/maps.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header>
+    <div class="utility">
+      <div class="wrap row">
+        <time datetime="2032-03-02">2032.03.02</time>
+        <nav aria-label="보조 메뉴" class="row" id="utility"></nav>
+      </div>
+    </div>
+    <div class="wrap row mast">
+      <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+      <nav id="desktop" aria-label="주 메뉴"></nav>
+      <button id="open" aria-controls="drawer" aria-expanded="false" aria-label="전체 메뉴 열기" hidden><span></span></button>
+    </div>
+  </header>
+  <dialog id="drawer" aria-labelledby="menu-title">
+    <div class="row drawer-head"><strong id="menu-title">전체 메뉴</strong><button id="close" aria-label="메뉴 닫기" autofocus>×</button></div>
+    <nav aria-label="모바일 주 메뉴"></nav>
+  </dialog>
+  <div id="notice" class="wrap" role="status"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap" id="frame">
+      <article id="content">
+        <h1 tabindex="-1">현실 세계 및 미개척지</h1>
+        <div data-dynamic><div role="status" class="announce"></div><section class="atlas" id="world-map" data-default="academy-city" >
+        <h2 tabindex="-1">현실 세계</h2><p>학원도시를 중심으로 다섯 지역이 펼쳐집니다. 약도에서 지역을 선택하면 외곽에서 확인한 풍경과 아직 확인하지 못한 정보를 함께 볼 수 있습니다.</p>
+        <div class="atlas-grid">
+        <figure class="media">
+        <object type="image/svg+xml" title="현실 세계" data-src="assets/geography/world/reality_world_map_web.svg" width="1600" height="1000"></object>
+        <button class="action outline" data-zoom aria-haspopup="dialog">자료 확대</button>
+        </figure>
+        <div class="choices"><button data-key="academy-city" aria-pressed="false">학원도시</button>
+        <button data-key="nova-mountains" aria-pressed="false">노바 산맥</button>
+        <button data-key="via-canyon" aria-pressed="false">비아 협곡</button>
+        <button data-key="lumen-plains" aria-pressed="false">루멘 평원</button>
+        <button data-key="silva-forest" aria-pressed="false">실바 삼림</button>
+        <button data-key="sola-coast" aria-pressed="false">솔라 해안</button></div>
+        <div class="summary">
+        <div data-summary="academy-city" hidden><h3>학원도시</h3><p>현실 세계 중앙에 위치한 도시입니다. 학원구역과 주변 학원가의 기능은 학원 생활에서 확인하세요.</p>
+        <p><a href="campus.html#city">학원도시 안내</a></p></div>
+        <div data-summary="nova-mountains" hidden><h3>노바 산맥</h3><p>북부</p>
+        <p>산봉우리들이 급한 경사로 이어지고 높은 곳에 눈이 쌓여 있습니다.</p></div>
+        <div data-summary="via-canyon" hidden><h3>비아 협곡</h3><p>북동부</p>
+        <p>양쪽 암벽에 지층이 드러나고 협곡 아래는 잘 보이지 않습니다.</p></div>
+        <div data-summary="lumen-plains" hidden><h3>루멘 평원</h3><p>동부</p>
+        <p>완만한 구릉을 따라 초지가 지평선까지 펼쳐집니다.</p></div>
+        <div data-summary="silva-forest" hidden><h3>실바 삼림</h3><p>서부</p>
+        <p>높은 나무들의 수관이 겹쳐 숲 안쪽을 보기 어렵습니다.</p></div>
+        <div data-summary="sola-coast" hidden><h3>솔라 해안</h3><p>남부</p>
+        <p>모래사장과 절벽이 바다에 접하고 먼 수면은 수평선까지 보입니다.</p></div>
+        </div></div></section><section id="observations" hidden><h2>미개척지 관측자료</h2><p>원거리 관측과 초입 탐사로 파악한 특징을 정리했습니다. 아직 심부까지 탐사한 기록은 없습니다. 관측도는 전체 지형이나 실제 거리·면적·경계를 나타내지 않습니다. 점선은 관측이 닿은 범위를 표시하며 위험도와는 무관합니다.</p><section hidden data-observation="nova-mountains"><h3>노바 산맥</h3><figure class="media"><img src="assets/geography/regions/nova_elevation_web.svg" alt="노바 산맥 관측도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns"><div><h3>확인</h3><ul><li>산봉우리들의 연속</li><li>급경사</li><li>고지대 적설</li><li>능선 너머 미관측</li></ul></div><div><h3>미확인</h3><ul><li>최고 고도</li><li>전체 길이</li><li>심부 환경</li><li>생태</li><li>자원</li><li>유적</li><li>거주 여부</li></ul></div></div></section>
+        <section hidden data-observation="via-canyon"><h3>비아 협곡</h3><figure class="media"><img src="assets/geography/regions/via_cross_section_web.svg" alt="비아 협곡 관측도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns"><div><h3>확인</h3><ul><li>가파른 암벽</li><li>노출 지층</li><li>협곡 아래의 제한된 시야</li></ul></div><div><h3>미확인</h3><ul><li>최대 깊이</li><li>전체 폭과 길이</li><li>심부 환경</li><li>생태</li><li>자원</li><li>유적</li><li>거주 여부</li></ul></div></div></section>
+        <section hidden data-observation="lumen-plains"><h3>루멘 평원</h3><figure class="media"><img src="assets/geography/regions/lumen_surface_web.svg" alt="루멘 평원 관측도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns"><div><h3>확인</h3><ul><li>완만한 구릉</li><li>지평선까지 펼쳐진 초지</li></ul></div><div><h3>미확인</h3><ul><li>전체 면적</li><li>고도 분포</li><li>심부 환경</li><li>생태</li><li>자원</li><li>유적</li><li>거주 여부</li></ul></div></div></section>
+        <section hidden data-observation="silva-forest"><h3>실바 삼림</h3><figure class="media"><img src="assets/geography/regions/silva_canopy_web.svg" alt="실바 삼림 관측도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns"><div><h3>확인</h3><ul><li>높은 나무</li><li>겹치는 수관으로 내부 관측 어려움</li></ul></div><div><h3>미확인</h3><ul><li>최대 수목 높이</li><li>삼림 범위</li><li>심부 환경</li><li>생태</li><li>자원</li><li>유적</li><li>거주 여부</li></ul></div></div></section>
+        <section hidden data-observation="sola-coast"><h3>솔라 해안</h3><figure class="media"><img src="assets/geography/regions/sola_coastal_web.svg" alt="솔라 해안 관측도"><button class="action outline" aria-haspopup="dialog" data-zoom>자료 확대</button></figure><div class="columns"><div><h3>확인</h3><ul><li>모래사장</li><li>해안 절벽</li><li>수평선까지의 가시 해역</li></ul></div><div><h3>미확인</h3><ul><li>해안선 길이</li><li>수심</li><li>외해 규모</li><li>심부 환경</li><li>생태</li><li>자원</li><li>유적</li><li>거주 여부</li></ul></div></div></section></section></div><nav class="related" aria-label="관련 안내"><strong>관련 안내</strong><a href="campus.html#city">학원도시 안내</a><a href="education.html#exploration">개척학과</a></nav>
+      </article>
+    </div>
+      <dialog id="poster" aria-labelledby="poster-title">
+        <div class="tools">
+          <strong id="poster-title">자료 확대</strong>
+          <button aria-label="축소">−</button><button aria-label="확대">+</button>
+          <button>화면에 맞추기</button><button autofocus aria-label="닫기">×</button>
+        </div>
+        <div class="paper" tabindex="0"></div>
+      </dialog>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row foot">
+        <a class="brand" href="index.html"><img src="assets/brand/logos/academy_logo_horizontal_web.svg" width="1200" height="320" alt="아르켈리아 학원 홈"></a>
+        <nav aria-label="하단 메뉴" class="row" id="bottom"></nav>
+        <button id="up" aria-label="맨 위로">↑</button>
+      </div>
+      <p>이 홈페이지는 창작 작품의 세계관을 바탕으로 구성한 가상의 교육기관 안내 사이트입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256" role="img">
+  <title>아르켈리아 학원 나침반</title>
+  <defs/>
+  <g id="compass-icon">
+    <circle cx="128" cy="128" r="91" stroke="white" fill="none" stroke-width="32" opacity="1"/>
+    <circle cx="128" cy="128" r="91" stroke="#0a2850" fill="#fbfdff" stroke-width="20" opacity="1"/>
+    <path d="M128 6 155 101 250 128 155 155 128 250 101 155 6 128 101 101Z" fill="#0a2850" stroke="white" stroke-width="7" opacity="1"/>
+    <path d="M128 6 155 101 250 128 155 155 128 250 101 155 6 128 101 101Z" fill="#0a2850" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M128 36V128L107 107Z M220 128H128L149 107Z M128 220V128L149 149Z M36 128H128L107 149Z" fill="#43adf3" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="128" cy="128" r="13" stroke="#0a2850" fill="white" stroke-width="4" opacity="1"/>
+  </g>
+</svg>

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "Q01",
+    "title": "미지의 지형 발견",
+    "question": "미개척지에서 지도에 기록되지 않은 지형을 발견했습니다. 무엇이 가장 궁금하십니까?",
+    "options": [
+      {
+        "id": "Q01_A",
+        "text": "이 지형은 어떤 과정을 거쳐 형성되었을까?",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q01_B",
+        "text": "이 지형을 통과하려면 어떤 준비가 필요할까?",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "responsibility"
+      },
+      {
+        "id": "Q01_C",
+        "text": "이곳에서 어떤 새로운 사실을 발견할 수 있을까?",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "challenge"
+      },
+      {
+        "id": "Q01_D",
+        "text": "이 지형은 향후 개척 활동에 어떤 영향을 미칠까?",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "judgment"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "title": "합동실습 계획",
+    "question": "합동실습을 위한 탐사 계획을 수립하게 되었습니다. 어떤 역할을 맡고 싶으십니까?",
+    "options": [
+      {
+        "id": "Q02_A",
+        "text": "팀원들의 역량을 파악하고 역할을 조율하는 일",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "cooperation",
+        "secondaryTrait": "judgment"
+      },
+      {
+        "id": "Q02_B",
+        "text": "기존 자료를 분석하고 탐사 목적을 구체화하는 일",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q02_C",
+        "text": "필요한 장비와 예상 위험을 검토하는 일",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "judgment"
+      },
+      {
+        "id": "Q02_D",
+        "text": "여러 탐사 후보지를 비교하고 새로운 계획을 제안하는 일",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "analysis"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "title": "새로운 장비",
+    "question": "처음 접하는 장비의 사용법을 익혀야 합니다. 어떤 방법을 선호하십니까?",
+    "options": [
+      {
+        "id": "Q03_A",
+        "text": "장비의 작동 원리와 구조부터 이해한다.",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q03_B",
+        "text": "정해진 사용법을 반복하여 숙달한다.",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q03_C",
+        "text": "다양한 기능을 직접 시험하며 익힌다.",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q03_D",
+        "text": "실제 상황을 가정하고 필요한 기능부터 익힌다.",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "analysis"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "title": "예상하지 못한 변화",
+    "question": "탐사 도중 예상하지 못한 기상 변화가 발생했습니다. 무엇을 우선하시겠습니까?",
+    "options": [
+      {
+        "id": "Q04_A",
+        "text": "변화가 발생한 원인과 지속 가능성을 파악한다.",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q04_B",
+        "text": "팀원들의 상태와 주변 환경을 확인한다.",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "cooperation"
+      },
+      {
+        "id": "Q04_C",
+        "text": "현재 조건에서도 수행 가능한 조사 활동을 검토한다.",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "judgment"
+      },
+      {
+        "id": "Q04_D",
+        "text": "기존 계획의 위험성을 재평가하고 대안을 마련한다.",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "responsibility"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "title": "자유 실습",
+    "question": "학원의 자유 실습 시간에 가장 참여하고 싶은 활동은 무엇입니까?",
+    "options": [
+      {
+        "id": "Q05_A",
+        "text": "다양한 환경을 가정한 상황 대응 훈련",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "challenge"
+      },
+      {
+        "id": "Q05_B",
+        "text": "미지의 생물이나 자연현상에 관한 연구",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q05_C",
+        "text": "여러 장비의 성능을 비교하고 운용법을 익히는 실습",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q05_D",
+        "text": "기존 연구 자료를 바탕으로 새로운 가설을 검증하는 실험",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "title": "의견 충돌",
+    "question": "팀원과 탐사 방향에 대한 의견이 일치하지 않습니다. 어떻게 해결하시겠습니까?",
+    "options": [
+      {
+        "id": "Q06_A",
+        "text": "서로의 의견을 비교할 수 있는 추가 근거를 확보한다.",
+        "explorationScore": 2,
+        "defenseScore": 2,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "cooperation"
+      },
+      {
+        "id": "Q06_B",
+        "text": "팀 전체의 목표와 우선순위를 다시 확인한다.",
+        "explorationScore": 2,
+        "defenseScore": 2,
+        "primaryTrait": "cooperation",
+        "secondaryTrait": "judgment"
+      },
+      {
+        "id": "Q06_C",
+        "text": "양쪽 의견을 반영할 수 있는 새로운 방법을 모색한다.",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "cooperation",
+        "secondaryTrait": "challenge"
+      },
+      {
+        "id": "Q06_D",
+        "text": "각 선택이 초래할 결과와 책임을 검토한다.",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "judgment"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "title": "미확인 자연현상",
+    "question": "충분히 설명되지 않은 자연현상에 관한 보고서를 받았습니다. 어떤 부분에 가장 관심이 가십니까?",
+    "options": [
+      {
+        "id": "Q07_A",
+        "text": "기존 이론으로 설명할 수 없는 부분",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q07_B",
+        "text": "현상이 인간과 주변 환경에 미칠 영향",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "judgment"
+      },
+      {
+        "id": "Q07_C",
+        "text": "관측 자료의 신뢰성과 측정 방법",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q07_D",
+        "text": "유사한 현상이 발생했을 때의 대응 방안",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "responsibility"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "title": "계획의 실패",
+    "question": "자신이 세운 계획이 실패했습니다. 이후 어떤 행동을 취하시겠습니까?",
+    "options": [
+      {
+        "id": "Q08_A",
+        "text": "실패 원인을 분석하고 기존 가설을 재검토한다.",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "responsibility"
+      },
+      {
+        "id": "Q08_B",
+        "text": "실패로 발생한 문제를 수습하고 책임을 다한다.",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "cooperation"
+      },
+      {
+        "id": "Q08_C",
+        "text": "기존과 다른 접근법을 구상하여 다시 시도한다.",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q08_D",
+        "text": "부족했던 역량을 파악하고 보완하기 위한 훈련을 한다.",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "challenge"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "title": "개척의 성과",
+    "question": "탐사 활동을 통해 얻은 성과 중 가장 보람을 느낄 것 같은 것은 무엇입니까?",
+    "options": [
+      {
+        "id": "Q09_A",
+        "text": "누구도 설명하지 못했던 현상의 원리를 밝혀내는 것",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q09_B",
+        "text": "어려운 상황에서도 팀원들과 임무를 완수하는 것",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "cooperation",
+        "secondaryTrait": "responsibility"
+      },
+      {
+        "id": "Q09_C",
+        "text": "인류가 활동할 수 있는 영역을 넓히는 것",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q09_D",
+        "text": "이후의 개척자들이 더욱 안전하게 활동할 수 있도록 기반을 마련하는 것",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "cooperation"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "title": "새로운 위험",
+    "question": "개척 과정에서 기존에 확인되지 않았던 위험 요소를 발견했습니다. 어떤 관점을 중요하게 생각하십니까?",
+    "options": [
+      {
+        "id": "Q10_A",
+        "text": "위험의 정체를 이해해야 근본적인 해결이 가능하다.",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q10_B",
+        "text": "위험이 통제되지 않는다면 무리하게 진행해서는 안 된다.",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "responsibility"
+      },
+      {
+        "id": "Q10_C",
+        "text": "불확실성을 줄이기 위한 새로운 조사 방법이 필요하다.",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q10_D",
+        "text": "발생 가능한 피해를 예측하고 대비책을 마련해야 한다.",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "judgment"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "title": "성장 방향",
+    "question": "학원에서 보내는 일 년 동안 가장 발전시키고 싶은 역량은 무엇입니까?",
+    "options": [
+      {
+        "id": "Q11_A",
+        "text": "복잡한 상황에서도 침착하게 판단하는 능력",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "judgment",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q11_B",
+        "text": "익숙한 지식과 관점의 한계를 넘어서는 능력",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q11_C",
+        "text": "어떠한 역경에서도 자신의 역할을 수행하는 능력",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "challenge"
+      },
+      {
+        "id": "Q11_D",
+        "text": "관찰과 경험을 새로운 지식으로 발전시키는 능력",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "analysis",
+        "secondaryTrait": "curiosity"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "title": "개척의 의미",
+    "question": "당신에게 있어 개척이란 무엇입니까?",
+    "options": [
+      {
+        "id": "Q12_A",
+        "text": "인류가 아직 이해하지 못한 세계를 알아가는 과정",
+        "explorationScore": 4,
+        "defenseScore": 0,
+        "primaryTrait": "curiosity",
+        "secondaryTrait": "analysis"
+      },
+      {
+        "id": "Q12_B",
+        "text": "다음 세대가 나아갈 수 있는 길을 마련하는 과정",
+        "explorationScore": 1,
+        "defenseScore": 3,
+        "primaryTrait": "cooperation",
+        "secondaryTrait": "responsibility"
+      },
+      {
+        "id": "Q12_C",
+        "text": "기존의 한계를 넘어 새로운 가능성을 발견하는 과정",
+        "explorationScore": 3,
+        "defenseScore": 1,
+        "primaryTrait": "challenge",
+        "secondaryTrait": "curiosity"
+      },
+      {
+        "id": "Q12_D",
+        "text": "불확실한 세계 속에서 인간의 삶과 미래를 지켜 나가는 과정",
+        "explorationScore": 0,
+        "defenseScore": 4,
+        "primaryTrait": "responsibility",
+        "secondaryTrait": "cooperation"
+      }
+    ]
+  }
+]
